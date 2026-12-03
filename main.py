@@ -7,7 +7,7 @@ Python standard library only.
 
 import os
 
-JOKE = "The office plants are thriving, which is suspicious \u2014 they\u2019re the only ones here getting regular feedback and sunlight."
+JOKE = "The office plants are thriving, which is suspicious \u2014 they\u2019re the only ones in here getting sunlight and feedback."
 
 OUTPUT_PATH = "/output/entry.txt"
 
